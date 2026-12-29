@@ -24,7 +24,7 @@ I'm currently strengthening my programming skills and exploring AI-assisted soft
 - Systems Engineering graduate from Universidad Loyola.
 - Previous software development experience at SDAYA.
 - Interested in artificial intelligence, automation, and software engineering.
-- Preparing to pursue a postgraduate diploma in AI-assisted software development at UPB.
+- Enrolled in a postgraduate diploma in AI-assisted software development at UPB (start date pending confirmation).
 - Based in Bolivia and interested in remote international internships and junior opportunities.
 
 ## Featured Projects
